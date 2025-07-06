@@ -1,0 +1,1583 @@
+[
+  {
+    "id": 1,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 2,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 2,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 4,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 3,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "A"
+    },
+    "gpa": 4.0,
+    "term": 1,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 4,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 6,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 5,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "A"
+    },
+    "gpa": 4.0,
+    "term": 5,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 6,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "B"
+    },
+    "gpa": 3.0,
+    "term": 8,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 7,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 5,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 8,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "D",
+      "CS101": "D",
+      "CS102": "B"
+    },
+    "gpa": 1.67,
+    "term": 2,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 9,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 1,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 10,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 3,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 11,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "C"
+    },
+    "gpa": 2.5,
+    "term": 4,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 12,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 4,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 13,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 4,
+    "interests": [
+      "AI",
+      "Security"
+    ]
+  },
+  {
+    "id": 14,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "B"
+    },
+    "gpa": 3.0,
+    "term": 5,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 15,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "B",
+      "CS102": "C"
+    },
+    "gpa": 3.0,
+    "term": 2,
+    "interests": [
+      "AI",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 16,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "D"
+    },
+    "gpa": 0.5,
+    "term": 3,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 17,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 7,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 18,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 1,
+    "interests": [
+      "AI",
+      "Security"
+    ]
+  },
+  {
+    "id": 19,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "A",
+      "CS102": "B"
+    },
+    "gpa": 3.67,
+    "term": 3,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 20,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102",
+      "DataStructures"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "C",
+      "CS102": "F",
+      "DataStructures": "F"
+    },
+    "gpa": 1.25,
+    "term": 8,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 21,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 6,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 22,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 3,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 23,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "F"
+    },
+    "gpa": 2.0,
+    "term": 5,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 24,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 6,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 25,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102",
+      "DataStructures"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "C",
+      "CS102": "D",
+      "DataStructures": "B"
+    },
+    "gpa": 2.5,
+    "term": 5,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 26,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 8,
+    "interests": [
+      "AI",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 27,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 3,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 28,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "B"
+    },
+    "gpa": 3.5,
+    "term": 7,
+    "interests": [
+      "Security",
+      "AI"
+    ]
+  },
+  {
+    "id": 29,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "B"
+    },
+    "gpa": 3.0,
+    "term": 4,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 30,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "C"
+    },
+    "gpa": 2.5,
+    "term": 5,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 31,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "C",
+      "CS101": "A"
+    },
+    "gpa": 3.0,
+    "term": 3,
+    "interests": [
+      "AI",
+      "Security"
+    ]
+  },
+  {
+    "id": 32,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "F"
+    },
+    "gpa": 1.5,
+    "term": 7,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 33,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "A"
+    },
+    "gpa": 3.5,
+    "term": 4,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 34,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "B"
+    },
+    "gpa": 3.5,
+    "term": 8,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 35,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "D",
+      "CS101": "B"
+    },
+    "gpa": 2.0,
+    "term": 5,
+    "interests": [
+      "AI",
+      "Security"
+    ]
+  },
+  {
+    "id": 36,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 2,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 37,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "D"
+    },
+    "gpa": 0.5,
+    "term": 7,
+    "interests": [
+      "Security",
+      "AI"
+    ]
+  },
+  {
+    "id": 38,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "A",
+      "CS102": "D"
+    },
+    "gpa": 1.67,
+    "term": 5,
+    "interests": [
+      "AI",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 39,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "F"
+    },
+    "gpa": 1.5,
+    "term": 1,
+    "interests": [
+      "Data Science",
+      "AI"
+    ]
+  },
+  {
+    "id": 40,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 4,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 41,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "A"
+    },
+    "gpa": 3.5,
+    "term": 7,
+    "interests": [
+      "AI",
+      "Security"
+    ]
+  },
+  {
+    "id": 42,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 2,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 43,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "D"
+    },
+    "gpa": 2.5,
+    "term": 6,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 44,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 4,
+    "interests": [
+      "Data Science",
+      "AI"
+    ]
+  },
+  {
+    "id": 45,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 5,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 46,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 2,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 47,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "B"
+    },
+    "gpa": 3.0,
+    "term": 7,
+    "interests": [
+      "Data Science",
+      "AI"
+    ]
+  },
+  {
+    "id": 48,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "B",
+      "CS102": "B"
+    },
+    "gpa": 2.0,
+    "term": 5,
+    "interests": [
+      "AI",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 49,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 7,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 50,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "D",
+      "CS101": "A",
+      "CS102": "F"
+    },
+    "gpa": 1.67,
+    "term": 1,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 51,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "D"
+    },
+    "gpa": 2.0,
+    "term": 5,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 52,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "A"
+    },
+    "gpa": 3.5,
+    "term": 8,
+    "interests": [
+      "AI",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 53,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 7,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 54,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "D"
+    },
+    "gpa": 2.5,
+    "term": 6,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 55,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "C",
+      "CS101": "D"
+    },
+    "gpa": 1.5,
+    "term": 4,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 56,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "C"
+    },
+    "gpa": 3.0,
+    "term": 1,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 57,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 3,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 58,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "C",
+      "CS101": "A"
+    },
+    "gpa": 3.0,
+    "term": 6,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 59,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102",
+      "DataStructures"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "B",
+      "CS102": "C",
+      "DataStructures": "B"
+    },
+    "gpa": 2.0,
+    "term": 1,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 60,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 8,
+    "interests": [
+      "AI",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 61,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 2,
+    "interests": [
+      "Data Science",
+      "AI"
+    ]
+  },
+  {
+    "id": 62,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 7,
+    "interests": [
+      "Data Science",
+      "AI"
+    ]
+  },
+  {
+    "id": 63,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "D",
+      "CS101": "A"
+    },
+    "gpa": 2.5,
+    "term": 5,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 64,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "C",
+      "CS101": "C"
+    },
+    "gpa": 2.0,
+    "term": 5,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 65,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 8,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 66,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 8,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 67,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 8,
+    "interests": [
+      "AI",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 68,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 2,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 69,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 1,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 70,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "F"
+    },
+    "gpa": 0.0,
+    "term": 7,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 71,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "C",
+      "CS101": "D"
+    },
+    "gpa": 1.5,
+    "term": 7,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 72,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "A",
+      "CS102": "F"
+    },
+    "gpa": 1.33,
+    "term": 4,
+    "interests": [
+      "Security",
+      "AI"
+    ]
+  },
+  {
+    "id": 73,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 7,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 74,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 1,
+    "interests": [
+      "Data Science",
+      "AI"
+    ]
+  },
+  {
+    "id": 75,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "C",
+      "CS101": "C"
+    },
+    "gpa": 2.0,
+    "term": 5,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 76,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "D"
+    },
+    "gpa": 2.0,
+    "term": 1,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 77,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 2,
+    "interests": [
+      "Security",
+      "AI"
+    ]
+  },
+  {
+    "id": 78,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "F"
+    },
+    "gpa": 2.0,
+    "term": 7,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 79,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "A"
+    },
+    "gpa": 3.5,
+    "term": 6,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 80,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 1,
+    "interests": [
+      "AI"
+    ]
+  },
+  {
+    "id": 81,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 3,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 82,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "A"
+    },
+    "gpa": 4.0,
+    "term": 7,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 83,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "D"
+    },
+    "gpa": 1.0,
+    "term": 3,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 84,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "F"
+    },
+    "gpa": 0.0,
+    "term": 5,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 85,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 4,
+    "interests": [
+      "Data Science",
+      "AI"
+    ]
+  },
+  {
+    "id": 86,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "A"
+    },
+    "gpa": 4.0,
+    "term": 2,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 87,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "F",
+      "CS102": "A"
+    },
+    "gpa": 2.33,
+    "term": 6,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 88,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "A",
+      "CS101": "F",
+      "CS102": "C"
+    },
+    "gpa": 2.0,
+    "term": 7,
+    "interests": [
+      "Security",
+      "AI"
+    ]
+  },
+  {
+    "id": 89,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "C"
+    },
+    "gpa": 2.0,
+    "term": 6,
+    "interests": [
+      "Security",
+      "Data Science"
+    ]
+  },
+  {
+    "id": 90,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "C",
+      "CS101": "A"
+    },
+    "gpa": 3.0,
+    "term": 5,
+    "interests": [
+      "Security",
+      "AI"
+    ]
+  },
+  {
+    "id": 91,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "C"
+    },
+    "gpa": 1.0,
+    "term": 2,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 92,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "C"
+    },
+    "gpa": 1.0,
+    "term": 8,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 93,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "B"
+    },
+    "gpa": 3.0,
+    "term": 3,
+    "interests": [
+      "Security"
+    ]
+  },
+  {
+    "id": 94,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 7,
+    "interests": [
+      "AI",
+      "Security"
+    ]
+  },
+  {
+    "id": 95,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "B",
+      "CS101": "F"
+    },
+    "gpa": 1.5,
+    "term": 7,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 96,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "B"
+    },
+    "gpa": 3.0,
+    "term": 5,
+    "interests": [
+      "Data Science",
+      "AI"
+    ]
+  },
+  {
+    "id": 97,
+    "completed_courses": [
+      "Math101",
+      "CS101"
+    ],
+    "grades": {
+      "Math101": "F",
+      "CS101": "A"
+    },
+    "gpa": 2.0,
+    "term": 2,
+    "interests": [
+      "Data Science",
+      "Security"
+    ]
+  },
+  {
+    "id": 98,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "F"
+    },
+    "gpa": 0.0,
+    "term": 2,
+    "interests": [
+      "Data Science"
+    ]
+  },
+  {
+    "id": 99,
+    "completed_courses": [
+      "Math101",
+      "CS101",
+      "CS102"
+    ],
+    "grades": {
+      "Math101": "D",
+      "CS101": "B",
+      "CS102": "D"
+    },
+    "gpa": 1.67,
+    "term": 7,
+    "interests": [
+      "AI",
+      "Security"
+    ]
+  },
+  {
+    "id": 100,
+    "completed_courses": [
+      "Math101"
+    ],
+    "grades": {
+      "Math101": "B"
+    },
+    "gpa": 3.0,
+    "term": 8,
+    "interests": [
+      "AI",
+      "Data Science"
+    ]
+  }
+]
