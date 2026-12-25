@@ -1,32 +1,35 @@
+# AI Curriculum Planner
 
-# AI Curriculum Planner: Adaptive Academic Advising
+A prototype academic advisor that models a curriculum as a prerequisite graph and uses Q-learning to score course choices for simulated students. Built for the 48 Hours AI Advisor Challenge.
 
-🎓 Simulates a smart academic advising system for 100 students using graph-based curriculum modeling and reinforcement learning.
+## How it works
 
-## 🔧 Features
+1. **Curriculum graph:** nine courses and their prerequisites, modelled as a directed graph with NetworkX.
+2. **Student simulation:** 100 generated profiles with completed courses, grades, GPA, term and interests.
+3. **Q-learning simulation:** samples sets of up to three eligible courses and updates a Q-table from the reward.
 
-- Curriculum Graph with prerequisites using NetworkX
-- Student Simulation: 100 profiles with GPA, courses, interests
-- RL-Based Recommendation using Q-learning
+| Element | Definition |
+|:--|:--|
+| State | Completed courses, GPA, term and interests |
+| Action | A set of up to three eligible courses |
+| Reward | Favors courses that match interests or unlock later courses, with a bonus for a GPA above 3.0; penalizes ineligible or repeated courses |
 
-## 📁 Files
+The student data is randomly generated and the simulation runs for 10 episodes, so this demonstrates the approach rather than a trained advisor.
 
-| File | Description |
-|------|-------------|
-| ai_curriculum_planner.py | Main script |
-| sample_students.json | Generated student data |
-| q_table.json | Learned Q-values |
-| curriculum_graph.png | Graph visualization |
-
-## 🚀 Run
+## Run it
 
 ```bash
 pip install networkx matplotlib
 python ai_curriculum_planner.py
 ```
 
-## 🧠 RL Summary
+The script writes `curriculum_graph.png`, `sample_students.json` and `q_table.json`.
 
-- **State** = (completed_courses, GPA, term_number, interests)
-- **Action** = Eligible next-term courses
-- **Reward** = GPA boost, interest match, graduation progress
+## Files
+
+| File | Description |
+|:--|:--|
+| `ai_curriculum_planner.py` | Graph, student simulation and Q-learning |
+| `sample_students.json` | Generated student profiles |
+| `q_table.json` | Saved Q-values |
+| `AI curriculum planner report.pdf` | Project report |
